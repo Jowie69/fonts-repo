@@ -1,0 +1,801 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Font Vault ULTIMATE — Creator + Logotype + Esports Edition</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Oswald:wght@300;400;700&family=Montserrat:wght@300;400;700;900&family=Playfair+Display:ital,wght@0,700;0,900;1,400&family=Raleway:wght@300;400;700;900&family=Barlow+Condensed:wght@400;700;800&family=Cormorant+Garamond:ital,wght@0,300;0,700;1,400&family=Space+Grotesk:wght@300;400;700&family=DM+Sans:wght@300;400;700&family=Archivo+Black&family=Anton&family=Exo+2:wght@400;700;900&family=Chakra+Petch:wght@400;600;700&family=Syne:wght@400;700;800&family=Unbounded:wght@400;700;900&family=Big+Shoulders+Display:wght@400;700;900&family=Italiana&family=Libre+Baskerville:ital,wght@0,400;0,700&family=Kanit:wght@400;700&family=Teko:wght@400;700&family=Graduate&family=Permanent+Marker&family=Caveat:wght@400;700&family=Pacifico&family=Abril+Fatface&family=Instrument+Serif:ital@0;1&family=Mea+Culpa&family=Inter:wght@400;700;900&family=Cinzel:wght@400;700;900&family=Tenor+Sans&family=Work+Sans:wght@300;400;700;900&family=Epilogue:wght@400;700;900&family=Hanken+Grotesk:wght@400;700;900&family=DM+Serif+Display:ital@0;1&family=Khand:wght@400;700&family=Big+Shoulders+Text:wght@400;700;900&family=Josefin+Sans:wght@300;400;700&family=Poppins:wght@300;400;700;900&family=Saira+Condensed:wght@700;900&family=Fjalla+One&family=Black+Han+Sans&family=Righteous&family=Noto+Serif+Display:ital,wght@0,300;0,700;1,400&family=Manrope:wght@400;700;900&family=Lexend:wght@300;400;700&family=Lora:ital,wght@0,400;0,700;1,400&family=Cinzel+Decorative:wght@400;700;900&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#07070e;--bg2:#0d0d18;--bg3:#12121e;
+  --card:#161624;--card2:#1b1b2a;
+  --accent:#c8ff00;--accent2:#ff3d6b;--accent3:#7b5cff;--accent4:#00d8ff;--accent5:#ff9500;
+  --text:#ededf7;--muted:#5f5f95;--border:rgba(255,255,255,0.055);--border2:rgba(255,255,255,0.12);
+}
+*{margin:0;padding:0;box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{background:var(--bg);color:var(--text);font-family:'DM Sans',sans-serif;min-height:100vh;overflow-x:hidden;}
+
+/* noise */
+body::before{content:'';position:fixed;inset:0;opacity:.3;pointer-events:none;z-index:0;
+  background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.04'/%3E%3C/svg%3E");}
+
+/* blobs */
+.b1,.b2,.b3{position:fixed;border-radius:50%;filter:blur(140px);pointer-events:none;z-index:0;}
+.b1{width:700px;height:700px;background:rgba(200,255,0,.035);top:-250px;left:-200px;}
+.b2{width:500px;height:500px;background:rgba(123,92,255,.045);bottom:-100px;right:-150px;}
+.b3{width:350px;height:350px;background:rgba(255,61,107,.035);top:40%;left:40%;}
+
+/* ─── HEADER ─── */
+header{position:sticky;top:0;z-index:200;background:rgba(7,7,14,.92);backdrop-filter:blur(28px);border-bottom:1px solid var(--border);}
+.hi{max-width:1800px;margin:0 auto;display:flex;align-items:center;gap:14px;padding:0 clamp(1rem,3.5vw,2.5rem);height:58px;}
+.logo{display:flex;align-items:center;gap:9px;text-decoration:none;flex-shrink:0;}
+.lm{width:30px;height:30px;background:var(--accent);border-radius:6px;display:grid;place-items:center;font-family:'Bebas Neue',sans-serif;font-size:18px;color:#07070e;line-height:1;}
+.ln{font-family:'Bebas Neue',sans-serif;font-size:17px;letter-spacing:3px;color:var(--text);}
+.ln em{color:var(--accent);font-style:normal;}
+.ltag{font-size:9px;font-weight:800;letter-spacing:1.5px;background:var(--accent2);color:#fff;padding:2px 6px;border-radius:3px;}
+.sw{flex:1;max-width:460px;position:relative;}
+.sw input{width:100%;background:var(--bg3);border:1px solid var(--border);border-radius:8px;padding:8px 13px 8px 38px;color:var(--text);font-family:'DM Sans',sans-serif;font-size:13px;outline:none;transition:border-color .2s;}
+.sw input:focus{border-color:var(--accent);}
+.sw input::placeholder{color:var(--muted);}
+.sw .si{position:absolute;left:12px;top:50%;transform:translateY(-50%);color:var(--muted);font-size:14px;pointer-events:none;}
+.hstat{font-size:11.5px;color:var(--muted);margin-left:auto;white-space:nowrap;}
+.hstat b{color:var(--accent);}
+
+/* ─── HERO ─── */
+.hero{position:relative;z-index:1;max-width:1800px;margin:0 auto;padding:4rem clamp(1rem,3.5vw,2.5rem) 2.5rem;}
+.hpill{display:inline-flex;align-items:center;gap:6px;background:rgba(200,255,0,.08);border:1px solid rgba(200,255,0,.22);color:var(--accent);font-size:10px;font-weight:800;letter-spacing:2.5px;text-transform:uppercase;padding:5px 14px;border-radius:100px;margin-bottom:1.2rem;}
+.hero h1{font-family:'Bebas Neue',sans-serif;font-size:clamp(2.8rem,7vw,6.5rem);line-height:.9;letter-spacing:1px;margin-bottom:1rem;}
+.hero h1 .g{color:var(--accent);}.hero h1 .r{color:var(--accent2);}
+.hero p{color:var(--muted);font-size:14.5px;line-height:1.78;max-width:560px;margin-bottom:1.8rem;}
+.src-row{display:flex;flex-wrap:wrap;gap:7px;margin-bottom:2rem;}
+.sc{display:inline-flex;align-items:center;gap:5px;background:var(--bg3);border:1px solid var(--border2);color:var(--text);font-size:11px;font-weight:600;padding:5px 12px;border-radius:100px;text-decoration:none;transition:all .2s;}
+.sc:hover{border-color:var(--accent);color:var(--accent);}
+.stats-row{display:flex;gap:24px;flex-wrap:wrap;}
+.st{display:flex;flex-direction:column;gap:2px;}
+.st-num{font-family:'Bebas Neue',sans-serif;font-size:2.2rem;line-height:1;color:var(--accent);}
+.st-lbl{font-size:10px;font-weight:700;letter-spacing:1.5px;text-transform:uppercase;color:var(--muted);}
+
+/* ─── SECTION NAV ─── */
+.sec-nav{position:sticky;top:58px;z-index:150;background:rgba(7,7,14,.9);backdrop-filter:blur(20px);border-bottom:1px solid var(--border);}
+.sec-nav-inner{max-width:1800px;margin:0 auto;display:flex;gap:0;overflow-x:auto;scrollbar-width:none;padding:0 clamp(1rem,3.5vw,2.5rem);}
+.sec-nav-inner::-webkit-scrollbar{display:none;}
+.snb{flex-shrink:0;background:transparent;border:none;border-bottom:2px solid transparent;color:var(--muted);padding:14px 18px;font-family:'DM Sans',sans-serif;font-size:12px;font-weight:700;letter-spacing:.5px;cursor:pointer;transition:all .2s;white-space:nowrap;}
+.snb:hover{color:var(--text);}
+.snb.on{color:var(--accent);border-bottom-color:var(--accent);}
+
+/* ─── CONTROLS ─── */
+.controls{position:relative;z-index:1;max-width:1800px;margin:0 auto;padding:1.5rem clamp(1rem,3.5vw,2.5rem);display:flex;flex-direction:column;gap:12px;}
+.fr{display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;padding-bottom:4px;}
+.fr::-webkit-scrollbar{display:none;}
+.fb{flex-shrink:0;background:var(--bg3);border:1px solid var(--border);color:var(--muted);padding:6px 14px;border-radius:100px;font-size:12px;font-family:'DM Sans',sans-serif;font-weight:600;cursor:pointer;transition:all .18s;white-space:nowrap;}
+.fb:hover{border-color:var(--accent);color:var(--accent);}
+.fb.on{background:var(--accent);border-color:var(--accent);color:#07070e;}
+.pr{display:flex;align-items:center;gap:11px;flex-wrap:wrap;}
+.pl{font-size:10.5px;font-weight:800;letter-spacing:1.5px;text-transform:uppercase;color:var(--muted);flex-shrink:0;}
+.pi{flex:1;min-width:160px;max-width:360px;background:var(--bg3);border:1px solid var(--border);border-radius:7px;padding:7px 12px;color:var(--text);font-family:'DM Sans',sans-serif;font-size:13px;outline:none;}
+.pi:focus{border-color:var(--accent);}
+.szw{display:flex;align-items:center;gap:7px;}
+input[type=range]{width:85px;accent-color:var(--accent);}
+.szv{font-size:11px;font-weight:800;color:var(--accent);min-width:30px;}
+
+/* ─── GRID ─── */
+.grid{position:relative;z-index:1;max-width:1800px;margin:0 auto;padding:0 clamp(1rem,3.5vw,2.5rem) 6rem;display:grid;grid-template-columns:repeat(auto-fill,minmax(310px,1fr));gap:1px;background:var(--border);border:1px solid var(--border);border-radius:14px;overflow:hidden;}
+
+/* ─── SECTION HEADER IN GRID ─── */
+.ghdr{grid-column:1/-1;background:var(--bg2);padding:10px 22px;display:flex;align-items:center;gap:10px;position:relative;}
+.ghdr::before{content:'';position:absolute;left:0;top:0;bottom:0;width:3px;}
+.ghdr.nick::before{background:var(--accent2);}
+.ghdr.lgo::before{background:var(--accent5);}
+.ghdr.esp::before{background:var(--accent3);}
+.ghdr.beh::before{background:var(--accent4);}
+.ghdr.vid::before{background:var(--accent);}
+.ghdr.prem::before{background:#ffc800;}
+.gdot{width:7px;height:7px;border-radius:50%;flex-shrink:0;}
+.ghdr span{font-family:'Bebas Neue',sans-serif;font-size:13px;letter-spacing:3px;}
+.ghdr small{font-size:9.5px;font-weight:700;letter-spacing:.5px;text-transform:uppercase;color:var(--muted);}
+
+/* ─── CARD ─── */
+.fc{background:var(--card);padding:20px;display:flex;flex-direction:column;gap:12px;transition:background .15s;cursor:default;position:relative;overflow:hidden;}
+.fc:hover{background:var(--card2);}
+.fc::after{content:'';position:absolute;inset:0;background:linear-gradient(135deg,rgba(200,255,0,.02) 0%,transparent 60%);opacity:0;transition:opacity .3s;pointer-events:none;}
+.fc:hover::after{opacity:1;}
+
+.ct{display:flex;justify-content:space-between;align-items:flex-start;gap:6px;}
+.fn{font-size:10.5px;font-weight:800;letter-spacing:1.5px;text-transform:uppercase;color:var(--muted);}
+.tags{display:flex;gap:3px;flex-wrap:wrap;justify-content:flex-end;}
+.tag{font-size:8.5px;font-weight:800;padding:2px 6px;border-radius:3px;white-space:nowrap;}
+.tag.nick{background:rgba(255,61,107,.12);color:#ff3d6b;}
+.tag.esp{background:rgba(123,92,255,.12);color:#7b5cff;}
+.tag.lgo{background:rgba(255,149,0,.12);color:#ff9500;}
+.tag.beh{background:rgba(0,216,255,.12);color:#00d8ff;}
+.tag.vi{background:rgba(200,255,0,.12);color:#c8ff00;}
+.tag.pr{background:rgba(255,200,0,.1);color:#ffc800;}
+.tag.gd{background:rgba(150,150,255,.1);color:#a0a0ff;}
+
+/* preview */
+.pv{min-height:52px;display:flex;align-items:center;word-break:break-word;line-height:1.05;color:var(--text);transition:font-size .1s;}
+
+/* desc + behance link */
+.dc{font-size:11px;color:var(--muted);line-height:1.65;}
+.blink{display:inline-flex;align-items:center;gap:4px;font-size:10px;font-weight:700;color:var(--accent4);text-decoration:none;margin-top:4px;}
+.blink:hover{color:var(--accent);}
+
+/* card bottom */
+.cb{display:flex;align-items:flex-end;justify-content:space-between;gap:7px;flex-wrap:wrap;}
+.cm{display:flex;flex-direction:column;gap:3px;}
+.sbadge{font-size:9.5px;font-weight:600;color:var(--muted);letter-spacing:.5px;text-transform:uppercase;}
+.lic{display:inline-flex;align-items:center;gap:3px;font-size:8.5px;font-weight:800;letter-spacing:.5px;text-transform:uppercase;padding:2px 6px;border-radius:3px;}
+.lic.free{background:rgba(200,255,0,.1);color:var(--accent);}
+.lic.trial{background:rgba(255,200,0,.1);color:#ffc800;}
+.lic.premium{background:rgba(123,92,255,.1);color:#7b5cff;}
+.lic.personal{background:rgba(255,149,0,.1);color:#ff9500;}
+.bg{display:flex;gap:4px;flex-wrap:wrap;}
+.db{display:inline-flex;align-items:center;gap:4px;text-decoration:none;font-size:9.5px;font-weight:800;letter-spacing:.3px;padding:5px 11px;border-radius:5px;transition:all .15s;text-transform:uppercase;}
+.db.p{background:var(--accent);color:#07070e;}
+.db.p:hover{background:#fff;transform:translateY(-1px);}
+.db.s{background:transparent;border:1px solid var(--border);color:var(--muted);}
+.db.s:hover{border-color:var(--accent);color:var(--accent);transform:translateY(-1px);}
+.db svg{width:10px;height:10px;flex-shrink:0;}
+
+/* no results */
+.nr{grid-column:1/-1;padding:5rem 2rem;text-align:center;}
+.nr h3{font-family:'Bebas Neue',sans-serif;font-size:2.5rem;color:var(--border);margin-bottom:.5rem;}
+.nr p{color:var(--muted);font-size:13px;}
+
+footer{position:relative;z-index:1;text-align:center;padding:1.5rem;font-size:11px;color:var(--muted);border-top:1px solid var(--border);}
+footer a{color:var(--accent);}
+
+@media(max-width:640px){
+  .grid{grid-template-columns:1fr;}
+  .hero h1{font-size:2.8rem;}
+  .hstat{display:none;}
+  .stats-row{gap:16px;}
+}
+</style>
+</head>
+<body>
+<div class="b1"></div><div class="b2"></div><div class="b3"></div>
+
+<header>
+  <div class="hi">
+    <a class="logo" href="#">
+      <div class="lm">F</div>
+      <div class="ln">Font<em>Vault</em></div>
+      <span class="ltag">ULTIMATE</span>
+    </a>
+    <div class="sw">
+      <span class="si">⌕</span>
+      <input id="si" type="text" placeholder="Search fonts, styles, use cases…">
+    </div>
+    <div class="hstat"><b id="vc">0</b> fonts</div>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="hpill">✦ Creator + Logotype + Esports — 2025/2026</div>
+  <h1>THE <span class="g">ULTIMATE</span><br>FONT <span class="r">VAULT</span></h1>
+  <p>Deep-researched from The Nick VFX, Video Editors Vault, Clarence Velasco (RV DigiArts), Behance logotype collections, esports Behance designers, and the Top 100 Fonts for 2026. Every font pros actually use.</p>
+  <div class="src-row">
+    <a class="sc" href="https://www.behance.net/rvcreates" target="_blank">⬡ RV DigiArts / Clarence Velasco</a>
+    <a class="sc" href="https://www.behance.net/search/projects/esports%20font" target="_blank">🎮 Behance Esports Fonts</a>
+    <a class="sc" href="https://www.behance.net/gallery/187480647/LOGOTYPE-COLLECTION-2023" target="_blank">⬡ Logotype Collection 2023</a>
+    <a class="sc" href="https://www.behance.net/gallery/240863915/Top-100-Fonts-Best-for-2026" target="_blank">⬡ Top 100 Fonts 2026</a>
+    <a class="sc" href="https://www.fontshare.com" target="_blank">◈ Fontshare</a>
+    <a class="sc" href="https://fonts.google.com" target="_blank">◉ Google Fonts</a>
+  </div>
+  <div class="stats-row">
+    <div class="st"><span class="st-num" id="totalCount">0</span><span class="st-lbl">Total Fonts</span></div>
+    <div class="st"><span class="st-num">8</span><span class="st-lbl">Categories</span></div>
+    <div class="st"><span class="st-num">6</span><span class="st-lbl">Sources</span></div>
+  </div>
+</section>
+
+<!-- SECTION NAV -->
+<nav class="sec-nav">
+  <div class="sec-nav-inner">
+    <button class="snb on" data-jump="all">All</button>
+    <button class="snb" data-jump="nick">🎬 Nick VFX</button>
+    <button class="snb" data-jump="logotype">⬡ Logotype</button>
+    <button class="snb" data-jump="esports">🎮 Esports</button>
+    <button class="snb" data-jump="rv">🇵🇭 RV DigiArts</button>
+    <button class="snb" data-jump="behance">⬡ Behance</button>
+    <button class="snb" data-jump="video">🎞 Video Staples</button>
+    <button class="snb" data-jump="premium">💎 Premium</button>
+  </div>
+</nav>
+
+<!-- CONTROLS -->
+<div class="controls">
+  <div class="fr" id="fr">
+    <button class="fb on" data-f="all">All Fonts</button>
+    <button class="fb" data-f="nick">🎬 Nick VFX</button>
+    <button class="fb" data-f="esp">🎮 Esports</button>
+    <button class="fb" data-f="lgo">⬡ Logotype</button>
+    <button class="fb" data-f="vi">🔥 Viral</button>
+    <button class="fb" data-f="beh">⬡ Behance</button>
+    <button class="fb" data-f="bold">◼ Bold/Impact</button>
+    <button class="fb" data-f="tall">↕ Tall/Condensed</button>
+    <button class="fb" data-f="elegant">✦ Elegant Serif</button>
+    <button class="fb" data-f="modern">● Modern Sans</button>
+    <button class="fb" data-f="cinematic">🎞 Cinematic</button>
+    <button class="fb" data-f="hud">🖥 HUD/Tech</button>
+    <button class="fb" data-f="script">✍ Script</button>
+    <button class="fb" data-f="free">🆓 Free Only</button>
+  </div>
+  <div class="pr">
+    <span class="pl">Preview</span>
+    <input class="pi" id="pi" type="text" value="Design Never Sleeps">
+    <div class="szw"><span class="pl">Size</span><input type="range" id="sr" min="18" max="90" value="42"><span class="szv" id="sv">42px</span></div>
+  </div>
+</div>
+
+<!-- GRID -->
+<div class="grid" id="grid"></div>
+
+<footer>✦ Font Vault ULTIMATE — All links go to official sources. Always verify license before commercial use. &nbsp;|&nbsp; <a href="https://www.behance.net/search/projects/font" target="_blank">Explore Behance Typography →</a></footer>
+
+<script>
+const DL=`<svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="8" y1="2" x2="8" y2="11"/><polyline points="4,7 8,11 12,7"/><line x1="2" y1="14" x2="14" y2="14"/></svg>`;
+const EX=`<svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M7 3H3v10h10V9"/><polyline points="10,2 14,2 14,6"/><line x1="9" y1="7" x2="14" y2="2"/></svg>`;
+
+// ── FONT DATABASE ──
+const FONTS = [
+
+  // ══════ SECTION: NICK VFX / VIDEO EDITORS VAULT ══════
+  { sec:"nick", secLabel:"🎬 Nick VFX & Video Editors Vault", secColor:"nick",
+    name:"Bebas Neue",css:"'Bebas Neue',sans-serif",w:"400",style:"All-Caps Display",
+    tags:["nick","vi","bold","tall","cinematic","free"],lic:"free",
+    desc:"The undisputed #1 font for YouTube thumbnails, video intros, and lower thirds. Bold, condensed, globally viral.",
+    dl:"https://fonts.google.com/specimen/Bebas+Neue",src:"Google Fonts" },
+
+  { sec:"nick",
+    name:"Thought",css:"'Big Shoulders Display',cursive",w:"900",style:"Bold Condensed",
+    tags:["nick","vi","bold","tall","cinematic"],lic:"free",
+    desc:"Seen directly in The Nick VFX reel — high-impact modern condensed sans made for dominant headlines and title cards.",
+    dl:"https://befonts.com/thought-font.html",src:"Befonts",
+    behance:"https://www.behance.net/gallery/53722725/LRC-Type-Stamp-RSPK-Collection-(Free)" },
+
+  { sec:"nick",
+    name:"Moho",css:"'Oswald',sans-serif",w:"700",style:"Square Geometric Sans",
+    tags:["nick","vi","cinematic"],lic:"premium",
+    desc:"From The Nick VFX showcase. Square letterforms inspired by early 20th-century modernism — elegant and cinematic for title sequences.",
+    dl:"https://www.myfonts.com/collections/moho-font-john-moore-type-foundry",src:"MyFonts" },
+
+  { sec:"nick",
+    name:"Hauspot",css:"'Work Sans',sans-serif",w:"700",style:"Modern Bold Sans",
+    tags:["nick","vi","bold"],lic:"free",
+    desc:"Spotted in Nick VFX font reels. Precisely designed for branding, posters, and bold visual communication with strong contemporary letterforms.",
+    dl:"https://freefontdl.com/hauspot-font/",src:"FreeFontDL" },
+
+  { sec:"nick",
+    name:"Aisling Headline",css:"'Cinzel',serif",w:"700",style:"Futuristic Display",
+    tags:["nick","vi","tall","cinematic","elegant"],lic:"free",
+    desc:"Long, futuristic typeface from the Nick VFX collection. Rich alternates and ligatures — stunning as a stylish overlay or cinematic title.",
+    dl:"https://befonts.com/aisling-font-2.html",src:"Befonts" },
+
+  { sec:"nick",
+    name:"Striker",css:"'Big Shoulders Text',sans-serif",w:"900",style:"Ultra Condensed Bold",
+    tags:["nick","vi","tall","bold","cinematic"],lic:"free",
+    desc:"Directly from the Nick VFX vault. Aggressive condensed sans for sports reels, event thumbnails, and hard-hitting title sequences.",
+    dl:"https://befonts.com/",src:"Befonts" },
+
+  { sec:"nick",
+    name:"Druk Wide",css:"'Archivo Black',sans-serif",w:"900",style:"Wide Grotesque",
+    tags:["nick","vi","bold"],lic:"trial",
+    desc:"One of the most viral fonts in design YouTube. Ultra-wide, ultra-heavy grotesque by Commercial Type. Used by Nike, Supreme, and editorial culture worldwide.",
+    dl:"https://commercialtype.com/catalog/druk/druk_wide",src:"Commercial Type",
+    alt:"https://www.cdnfonts.com/druk-wide-trial.font" },
+
+  { sec:"nick",
+    name:"Instrument Serif",css:"'Instrument Serif',serif",w:"400",style:"Editorial Italic Serif",
+    tags:["nick","beh","cinematic","elegant"],lic:"free",
+    desc:"Spotted in the Nick VFX italic section. Contemporary take on old-style serifs — absolutely stunning in italic for cinematic overlays.",
+    dl:"https://fonts.google.com/specimen/Instrument+Serif",src:"Google Fonts" },
+
+  { sec:"nick",
+    name:"Mea Culpa",css:"'Mea Culpa',cursive",w:"400",style:"Calligraphic Script",
+    tags:["nick","vi","script"],lic:"free",
+    desc:"From the Nick VFX script font collection. Elegant calligraphic script with organic flow — signature look for luxury event branding and premium reels.",
+    dl:"https://fonts.google.com/specimen/Mea+Culpa",src:"Google Fonts" },
+
+  { sec:"nick",
+    name:"Inter Black",css:"'Inter',sans-serif",w:"900",style:"Screen-Optimized Sans",
+    tags:["nick","vi","bold","modern"],lic:"free",
+    desc:"Featured in the Nick VFX vault at max weight (900). A powerhouse for lower thirds, subtitles, and clean modern title cards.",
+    dl:"https://fonts.google.com/specimen/Inter",src:"Google Fonts" },
+
+  // ══════ SECTION: LOGOTYPE COLLECTION ══════
+  { sec:"lgo", secLabel:"⬡ Logotype & Wordmark Fonts", secColor:"lgo",
+    name:"Futura",css:"'Josefin Sans',sans-serif",w:"700",style:"Geometric Logotype",
+    tags:["lgo","vi","bold","modern"],lic:"premium",
+    desc:"Used by Louis Vuitton, Nike, Volkswagen, and hundreds of global brands. The quintessential geometric logotype font — sharp, timeless, commanding.",
+    dl:"https://www.myfonts.com/collections/futura-font-bauer-types",src:"MyFonts" },
+
+  { sec:"lgo",
+    name:"Helvetica Neue",css:"'Work Sans',sans-serif",w:"700",style:"Swiss Grotesque",
+    tags:["lgo","vi","bold"],lic:"premium",
+    desc:"Used in BMW, Microsoft, Apple, American Airlines, Panasonic logos. The world's most trusted grotesque — the gold standard of wordmark typography.",
+    dl:"https://www.myfonts.com/collections/neue-helvetica-font-linotype",src:"MyFonts" },
+
+  { sec:"lgo",
+    name:"Clash Display",css:"'Syne',sans-serif",w:"700",style:"Premium Geometric Display",
+    tags:["lgo","beh","vi","modern"],lic:"free",
+    desc:"The most sought-after font on Fontshare. Used by top creative studios globally for editorial brands, luxury identities, and social-first content.",
+    dl:"https://www.fontshare.com/fonts/clash-display",src:"Fontshare (Free)" },
+
+  { sec:"lgo",
+    name:"Satoshi",css:"'Epilogue',sans-serif",w:"700",style:"Tech Logotype Sans",
+    tags:["lgo","beh","vi","modern"],lic:"free",
+    desc:"Beloved across the Behance design community. Geometric sans-serif dominating tech branding, SaaS startups, and contemporary editorial.",
+    dl:"https://www.fontshare.com/fonts/satoshi",src:"Fontshare (Free)" },
+
+  { sec:"lgo",
+    name:"Monument Extended",css:"'Epilogue',sans-serif",w:"900",style:"Extended Grotesque",
+    tags:["lgo","beh","vi","bold"],lic:"trial",
+    desc:"330K+ Behance views. Brutalist-inspired extended grotesque by Pangram Pangram — the go-to for editorial brands, agency websites, and luxury visual identities.",
+    dl:"https://pangrampangram.com/products/monument-extended",src:"Pangram Pangram",
+    behance:"https://www.behance.net/gallery/78030889/Monument-Extended" },
+
+  { sec:"lgo",
+    name:"PP Neue Montreal",css:"'Raleway',sans-serif",w:"600",style:"Premium Grotesque",
+    tags:["lgo","vi","modern"],lic:"trial",
+    desc:"Standard for top AI startups, luxury editorial, and global agencies. A refined grotesque with exceptional typographic balance across all weights.",
+    dl:"https://pangrampangram.com/products/neue-montreal",src:"Pangram Pangram" },
+
+  { sec:"lgo",
+    name:"GT America",css:"'Hanken Grotesk',sans-serif",w:"700",style:"Premium Grotesque",
+    tags:["lgo","vi"],lic:"premium",
+    desc:"Bridges 19th-century American gothics with 20th-century Swiss design. Used by global fashion brands and top agencies worldwide.",
+    dl:"https://www.gt-america.com",src:"Grilli Type" },
+
+  { sec:"lgo",
+    name:"Cormorant Garamond",css:"'Cormorant Garamond',serif",w:"300",style:"Ultra-Refined Luxury Serif",
+    tags:["lgo","elegant","cinematic"],lic:"free",
+    desc:"The #1 free luxury logotype font. Ultra-refined proportions for jewelry, couture, wedding brands, and prestige visual identities worldwide.",
+    dl:"https://fonts.google.com/specimen/Cormorant+Garamond",src:"Google Fonts" },
+
+  { sec:"lgo",
+    name:"Manrope",css:"'Manrope',sans-serif",w:"700",style:"Geometric Logotype",
+    tags:["lgo","modern"],lic:"free",
+    desc:"Used by designers in real branding projects (incl. Medihuanna identity). Clean geometric personality perfect for modern tech and lifestyle wordmarks.",
+    dl:"https://fonts.google.com/specimen/Manrope",src:"Google Fonts" },
+
+  { sec:"lgo",
+    name:"Cinzel",css:"'Cinzel',serif",w:"700",style:"Roman Inscription Logotype",
+    tags:["lgo","cinematic","elegant"],lic:"free",
+    desc:"Based on classical Roman inscriptions. Absolutely stunning for film title cards, documentary branding, and luxury logotypes inspired by antiquity.",
+    dl:"https://fonts.google.com/specimen/Cinzel",src:"Google Fonts" },
+
+  { sec:"lgo",
+    name:"Cinzel Decorative",css:"'Cinzel Decorative',serif",w:"900",style:"Ornamental Display",
+    tags:["lgo","cinematic","elegant","vi"],lic:"free",
+    desc:"The ornamental version of Cinzel — perfect for high-end title sequences, award show graphics, and luxury brand intros. Absolute prestige energy.",
+    dl:"https://fonts.google.com/specimen/Cinzel+Decorative",src:"Google Fonts" },
+
+  { sec:"lgo",
+    name:"Italiana",css:"'Italiana',serif",w:"400",style:"Fashion Magazine Serif",
+    tags:["lgo","elegant"],lic:"free",
+    desc:"Extremely fine hairlines reminiscent of Vogue and Harper's Bazaar mastheads. Pure fashion-editorial energy — the serif of high couture.",
+    dl:"https://fonts.google.com/specimen/Italiana",src:"Google Fonts" },
+
+  { sec:"lgo",
+    name:"Tenor Sans",css:"'Tenor Sans',sans-serif",w:"400",style:"Minimalist Logotype",
+    tags:["lgo","modern","elegant"],lic:"free",
+    desc:"Minimalist, refined, perfect for luxury wordmarks and clean editorial logotypes. A hidden gem in the Google Fonts library.",
+    dl:"https://fonts.google.com/specimen/Tenor+Sans",src:"Google Fonts" },
+
+  { sec:"lgo",
+    name:"Canela",css:"'DM Serif Display',serif",w:"400",style:"High-Contrast Editorial Serif",
+    tags:["lgo","vi","elegant"],lic:"premium",
+    desc:"Commercial Type's high-contrast serif with striking character. Perfect for brands wanting sophistication with a contemporary edge.",
+    dl:"https://commercialtype.com/catalog/canela",src:"Commercial Type" },
+
+  { sec:"lgo",
+    name:"Butler",css:"'Playfair Display',serif",w:"700",style:"Bodoni-Inspired Serif",
+    tags:["lgo","beh","elegant"],lic:"free",
+    desc:"Inspired by Bodoni — modern curves meet classic structure. Widely loved in luxury print, packaging, and brand identities on Behance.",
+    dl:"https://befonts.com/butler-font.html",src:"Befonts" },
+
+  // ══════ SECTION: ESPORTS & GAMING ══════
+  { sec:"esp", secLabel:"🎮 Esports, Gaming & Sports Design", secColor:"esp",
+    name:"Midgame",css:"'Black Han Sans',sans-serif",w:"400",style:"Bold Universal Block",
+    tags:["esp","vi","bold"],lic:"free",
+    desc:"63 appreciations, 926+ views on Behance. Bold universal block typeface with heavy geometric forms and sharp cuts. Perfectly suited for esports branding, posters, and team identities.",
+    dl:"https://fontesk.com/midgame-font/",src:"Fontesk",
+    behance:"https://www.behance.net/gallery/241529231/MIDGAME-TYPE-SPECIMEN-(FREE-FONT)" },
+
+  { sec:"esp",
+    name:"Stadium",css:"'Teko',sans-serif",w:"700",style:"Slim Condensed Display",
+    tags:["esp","vi","tall","bold"],lic:"free",
+    desc:"413 appreciations, 13.6K+ views on Behance. Slim condensed font perfect for sports T-shirt designs, logos, and album cover arts. Free for commercial use.",
+    dl:"https://befonts.com/stadium-display-font.html",src:"Befonts",
+    behance:"https://www.behance.net/gallery/109916599/STADIUM-FREE-DISPLAY-FONT" },
+
+  { sec:"esp",
+    name:"Redwing",css:"'Big Shoulders Text',sans-serif",w:"900",style:"Athletic Block",
+    tags:["esp","vi","bold"],lic:"trial",
+    desc:"1,457 appreciations, 22K+ views on Behance. Athletic block typeface by Jeremy Nelson inspired by industrial typography. The vintage sports font for jerseys, logos, and sports branding.",
+    dl:"https://befonts.com/redwing-display-font.html",src:"Befonts",
+    behance:"https://www.behance.net/gallery/92658241/REDWING-FREE-ATHLETIC-BLOCK-TYPEFEACE" },
+
+  { sec:"esp",
+    name:"Discopia",css:"'Exo 2',sans-serif",w:"900",style:"Futuristic Tech",
+    tags:["esp","vi","hud","bold"],lic:"trial",
+    desc:"1,119 appreciations, 18.5K+ views on Behance. The top futuristic/tech font in the esports Behance community. Perfectly fits gaming logos, synthwave, cyberpunk, and HUD design.",
+    dl:"https://freefontdl.com/discopia-font/",src:"FreeFontDL",
+    behance:"https://www.behance.net/gallery/115449661/Discopia-Futuristic-Tech-Fonts" },
+
+  { sec:"esp",
+    name:"Chakra Petch",css:"'Chakra Petch',sans-serif",w:"700",style:"Motorsport HUD",
+    tags:["esp","hud","vi","bold"],lic:"free",
+    desc:"Inspired by motorsport dashboards. THE font for HUD elements, speed edits, racing content, and gaming graphics — a consistent choice in esports Behance portfolios.",
+    dl:"https://fonts.google.com/specimen/Chakra+Petch",src:"Google Fonts" },
+
+  { sec:"esp",
+    name:"Teko",css:"'Teko',sans-serif",w:"700",style:"HUD Condensed",
+    tags:["esp","hud","tall","bold"],lic:"free",
+    desc:"Tight angular cuts used widely in esports overlays, sports tickers, and gaming HUD graphics. A cornerstone of competitive gaming design.",
+    dl:"https://fonts.google.com/specimen/Teko",src:"Google Fonts" },
+
+  { sec:"esp",
+    name:"Exo 2",css:"'Exo 2',sans-serif",w:"900",style:"Sci-Fi Geometric",
+    tags:["esp","hud","bold"],lic:"free",
+    desc:"A sci-fi geometric heavily used by esports designers on Behance. Futuristic edge perfect for gaming thumbnails, team branding, and tech videos.",
+    dl:"https://fonts.google.com/specimen/Exo+2",src:"Google Fonts" },
+
+  { sec:"esp",
+    name:"Kanit",css:"'Kanit',sans-serif",w:"700",style:"Dynamic Angular Sans",
+    tags:["esp","bold","hud"],lic:"free",
+    desc:"Slightly italic optical axis creates dynamic forward motion. Popular across esports team logos, gaming thumbnails, and action-oriented reels.",
+    dl:"https://fonts.google.com/specimen/Kanit",src:"Google Fonts" },
+
+  { sec:"esp",
+    name:"Khand",css:"'Khand',sans-serif",w:"700",style:"Compact Angular Sans",
+    tags:["esp","hud","bold"],lic:"free",
+    desc:"Compact, angular, engineered for dense layouts. A hidden gem for esports lower thirds, ticker graphics, and player stat overlays.",
+    dl:"https://fonts.google.com/specimen/Khand",src:"Google Fonts" },
+
+  { sec:"esp",
+    name:"Graduate",css:"'Graduate',serif",w:"400",style:"Collegiate Block",
+    tags:["esp","bold"],lic:"free",
+    desc:"Classic American collegiate block letterform. Standard for esports jersey graphics, sports team posters, and championship title designs.",
+    dl:"https://fonts.google.com/specimen/Graduate",src:"Google Fonts" },
+
+  { sec:"esp",
+    name:"Barlow Condensed",css:"'Barlow Condensed',sans-serif",w:"800",style:"Condensed Military",
+    tags:["esp","tall","bold"],lic:"free",
+    desc:"Cinema-grade condensed sans widely used in esports graphics for player cards, tournament brackets, and competition poster design.",
+    dl:"https://fonts.google.com/specimen/Barlow+Condensed",src:"Google Fonts" },
+
+  { sec:"esp",
+    name:"Anton",css:"'Anton',sans-serif",w:"400",style:"Impact Condensed",
+    tags:["esp","vi","tall","bold"],lic:"free",
+    desc:"Punchy, aggressive condensed — dominates esports thumbnails, gaming channel art, sports reels, and hype video intros.",
+    dl:"https://fonts.google.com/specimen/Anton",src:"Google Fonts" },
+
+  // ══════ SECTION: RV DIGIARTS / CLARENCE VELASCO ══════
+  { sec:"rv", secLabel:"🇵🇭 RV DigiArts / Clarence Velasco — Esports & Poster Style", secColor:"beh",
+    name:"Bebas Neue",css:"'Bebas Neue',sans-serif",w:"400",style:"Cinematic Title",
+    tags:["nick","vi","bold","tall","cinematic","free"],lic:"free",
+    desc:"Cornerstone of Clarence Velasco's esports poster work (Blacklist Intl., F1 fan posters). Bold all-caps title font with cinematic authority.",
+    dl:"https://fonts.google.com/specimen/Bebas+Neue",src:"Google Fonts" },
+
+  { sec:"rv",
+    name:"Montserrat",css:"'Montserrat',sans-serif",w:"900",style:"Geometric Sans",
+    tags:["nick","vi","modern","bold"],lic:"free",
+    desc:"Used across Clarence Velasco's sports poster and social media collections. The most versatile sans for body copy paired with bold display type.",
+    dl:"https://fonts.google.com/specimen/Montserrat",src:"Google Fonts" },
+
+  { sec:"rv",
+    name:"Anton",css:"'Anton',sans-serif",w:"400",style:"Impact Condensed",
+    tags:["esp","vi","tall","bold"],lic:"free",
+    desc:"Seen throughout the RV DigiArts esports graphics collection. Max-impact condensed for player names, stats, and event title overlays.",
+    dl:"https://fonts.google.com/specimen/Anton",src:"Google Fonts" },
+
+  { sec:"rv",
+    name:"Oswald",css:"'Oswald',sans-serif",w:"700",style:"Condensed Versatile",
+    tags:["nick","vi","tall","bold"],lic:"free",
+    desc:"Used in Clarence's NBA poster and social media graphics collections. Reliable condensed sans for athlete names and stat graphics.",
+    dl:"https://fonts.google.com/specimen/Oswald",src:"Google Fonts" },
+
+  { sec:"rv",
+    name:"Cinzel",css:"'Cinzel',serif",w:"900",style:"Roman Cinematic",
+    tags:["lgo","cinematic","elegant"],lic:"free",
+    desc:"Appears in Clarence Velasco's high-end fan poster work. Gives esports and sports content a cinematic, championship-worthy feel.",
+    dl:"https://fonts.google.com/specimen/Cinzel",src:"Google Fonts" },
+
+  { sec:"rv",
+    name:"Playfair Display",css:"'Playfair Display',serif",w:"900",style:"High-Contrast Serif",
+    tags:["lgo","vi","elegant","cinematic"],lic:"free",
+    desc:"Used in Clarence's BINI Mikha and Alex Eala fan poster work. High-contrast serif that elevates any subject to cover-story status.",
+    dl:"https://fonts.google.com/specimen/Playfair+Display",src:"Google Fonts" },
+
+  // ══════ SECTION: BEHANCE COMMUNITY DEEP CUTS ══════
+  { sec:"beh", secLabel:"⬡ Behance Community — Deep Cuts & Rising Stars", secColor:"beh",
+    name:"Nohemi",css:"'Hanken Grotesk',sans-serif",w:"700",style:"Variable Display Sans",
+    tags:["beh","vi","modern"],lic:"free",
+    desc:"117K+ views on Behance. Variable font with 9 styles — clean, geometric, extremely versatile for branding, UI, and editorial across all weights.",
+    dl:"https://befonts.com/nohemi-font-family.html",src:"Befonts",
+    behance:"https://www.behance.net/gallery/115741481/Nohemi-Free-Variable-Font" },
+
+  { sec:"beh",
+    name:"Extenda",css:"'Big Shoulders Display',sans-serif",w:"700",style:"Multi-Width Display",
+    tags:["beh","vi","tall","bold"],lic:"trial",
+    desc:"110K+ views on Behance. Multi-width family from condensed to extended by Velvetyne. The most acclaimed free display type family of recent years.",
+    dl:"https://www.futurefonts.xyz/velvetyne/extenda",src:"Future Fonts",
+    behance:"https://www.behance.net/gallery/96615957/Extenda-Multi-Width-Display-Family" },
+
+  { sec:"beh",
+    name:"Olegos",css:"'Noto Serif Display',serif",w:"700",style:"Serif Display",
+    tags:["beh","vi","elegant"],lic:"free",
+    desc:"200K+ views on Behance. Stunning free serif typeface that earned massive appreciation from the global Behance design community.",
+    dl:"https://www.behance.net/gallery/148396561/Olegos-Typeface-(Free)",src:"Behance",
+    behance:"https://www.behance.net/gallery/148396561/Olegos-Typeface-(Free)" },
+
+  { sec:"beh",
+    name:"Syne",css:"'Syne',sans-serif",w:"800",style:"Contemporary Award-Winner",
+    tags:["beh","vi","modern"],lic:"free",
+    desc:"Award-winning contemporary sans used in premium design studios and editorial branding worldwide. A Behance and Google Fonts favourite.",
+    dl:"https://fonts.google.com/specimen/Syne",src:"Google Fonts" },
+
+  { sec:"beh",
+    name:"Casko",css:"'Raleway',sans-serif",w:"700",style:"Modern Geometric",
+    tags:["beh","vi"],lic:"free",
+    desc:"21K+ views on Behance. Clean geometric font from a rising Philippine designer. Beautiful for titles, branding overlays, and minimal poster layouts.",
+    dl:"https://www.behance.net/gallery/155527549/Casko-Font-Download-Free-Font",src:"Behance",
+    behance:"https://www.behance.net/gallery/155527549/Casko-Font-Download-Free-Font" },
+
+  { sec:"beh",
+    name:"Bigger Display",css:"'Big Shoulders Display',sans-serif",w:"900",style:"Bold Display",
+    tags:["beh","vi","bold"],lic:"free",
+    desc:"61K+ views on Behance. Oversized bold display typeface loved by designers for posters, social media, and high-impact branding.",
+    dl:"https://www.behance.net/gallery/127682879/Bigger-Display-Free-Font",src:"Behance",
+    behance:"https://www.behance.net/gallery/127682879/Bigger-Display-Free-Font" },
+
+  { sec:"beh",
+    name:"Editorial New",css:"'DM Serif Display',serif",w:"400",style:"Narrow Editorial Serif",
+    tags:["beh","vi","elegant","cinematic"],lic:"trial",
+    desc:"From Pangram Pangram on Behance. Precise narrow serif with a 1990s editorial feel — rich and contemporary, used by luxury editorial studios globally.",
+    dl:"https://pangrampangram.com/products/editorial-new",src:"Pangram Pangram" },
+
+  { sec:"beh",
+    name:"Cabinet Grotesk",css:"'Hanken Grotesk',sans-serif",w:"900",style:"Variable Grotesque",
+    tags:["beh","vi","modern"],lic:"free",
+    desc:"Variable grotesque from Fontshare — trending in premium branding studios and editorial design worldwide. One of Fontshare's most-downloaded releases.",
+    dl:"https://www.fontshare.com/fonts/cabinet-grotesk",src:"Fontshare (Free)" },
+
+  { sec:"beh",
+    name:"Switzer",css:"'Work Sans',sans-serif",w:"700",style:"90s Magazine Sans",
+    tags:["beh","vi","modern"],lic:"free",
+    desc:"18 styles including italics. Inspired by 1990s magazine typography. Featured in multiple Behance branding collections for its editorial personality.",
+    dl:"https://www.fontshare.com/fonts/switzer",src:"Fontshare (Free)" },
+
+  { sec:"beh",
+    name:"General Sans",css:"'Josefin Sans',sans-serif",w:"700",style:"Geometric Sans",
+    tags:["beh","modern"],lic:"free",
+    desc:"Inspired by geometric type of the 1920s–30s. Used by Figma communities and top design agencies — appears in numerous Behance branding case studies.",
+    dl:"https://www.fontshare.com/fonts/general-sans",src:"Fontshare (Free)" },
+
+  { sec:"beh",
+    name:"Unbounded",css:"'Unbounded',sans-serif",w:"900",style:"Geometric / Web3",
+    tags:["beh","vi","modern","bold"],lic:"free",
+    desc:"Inspired by the infinite web — a Behance community favourite for crypto, tech, and futuristic brand identities. Wide proportions, massive presence.",
+    dl:"https://fonts.google.com/specimen/Unbounded",src:"Google Fonts" },
+
+  // ══════ SECTION: VIDEO EDITING STAPLES ══════
+  { sec:"video", secLabel:"🎞 Video Editing Staples — Titles, Subtitles, Overlays", secColor:"vid",
+    name:"Oswald",css:"'Oswald',sans-serif",w:"700",style:"Condensed Title Font",
+    tags:["nick","vi","tall","bold","cinematic"],lic:"free",
+    desc:"The reliable workhorse for video titles, documentary lower thirds, and cinematic subtitle overlays. Works beautifully in every video editor.",
+    dl:"https://fonts.google.com/specimen/Oswald",src:"Google Fonts" },
+
+  { sec:"video",
+    name:"Saira Condensed",css:"'Saira Condensed',sans-serif",w:"900",style:"Ultra Condensed",
+    tags:["vi","tall","bold"],lic:"free",
+    desc:"Extreme condensed proportions for maximum impact in small spaces. Great for subtitles, ticker graphics, and banner-style text in Premiere or CapCut.",
+    dl:"https://fonts.google.com/specimen/Saira+Condensed",src:"Google Fonts" },
+
+  { sec:"video",
+    name:"Poppins",css:"'Poppins',sans-serif",w:"700",style:"Rounded Geometric",
+    tags:["vi","modern","bold"],lic:"free",
+    desc:"One of the most-used fonts globally for social media and video. Perfectly rounded geometry brilliant for clean branding and modern video graphics.",
+    dl:"https://fonts.google.com/specimen/Poppins",src:"Google Fonts" },
+
+  { sec:"video",
+    name:"DM Serif Display",css:"'DM Serif Display',serif",w:"400",style:"Elegant Title Serif",
+    tags:["vi","cinematic","elegant"],lic:"free",
+    desc:"Classic serif with modern proportions for premium digital and cinematic title sequences. Gorgeous in italic for documentary and premium content.",
+    dl:"https://fonts.google.com/specimen/DM+Serif+Display",src:"Google Fonts" },
+
+  { sec:"video",
+    name:"Lora",css:"'Lora',serif",w:"700",style:"Calligraphic Body Serif",
+    tags:["vi","cinematic","elegant"],lic:"free",
+    desc:"Calligraphic roots with contemporary proportions — ideal for long-form video title cards, end screens, and narrative typography.",
+    dl:"https://fonts.google.com/specimen/Lora",src:"Google Fonts" },
+
+  { sec:"video",
+    name:"Permanent Marker",css:"'Permanent Marker',cursive",w:"400",style:"Marker Script",
+    tags:["vi","script"],lic:"free",
+    desc:"Raw, authentic marker feel. Viral on meme edits, reaction videos, DIY content, and YouTube annotation-style overlays.",
+    dl:"https://fonts.google.com/specimen/Permanent+Marker",src:"Google Fonts" },
+
+  { sec:"video",
+    name:"Caveat",css:"'Caveat',cursive",w:"700",style:"Casual Handwritten",
+    tags:["vi","script"],lic:"free",
+    desc:"Natural handwriting with an approachable creative feel. Popular for annotations, explainer content, vlog text overlays, and story graphics.",
+    dl:"https://fonts.google.com/specimen/Caveat",src:"Google Fonts" },
+
+  { sec:"video",
+    name:"Abril Fatface",css:"'Abril Fatface',serif",w:"400",style:"Fat Display Serif",
+    tags:["vi","bold","cinematic"],lic:"free",
+    desc:"Ultra-heavy display serif inspired by 19th-century advertising. Signature luxury poster energy — highly effective for music video and editorial intros.",
+    dl:"https://fonts.google.com/specimen/Abril+Fatface",src:"Google Fonts" },
+
+  { sec:"video",
+    name:"Pacifico",css:"'Pacifico',cursive",w:"400",style:"Retro Casual Script",
+    tags:["vi","script"],lic:"free",
+    desc:"The quintessential casual script — on every surf brand, lifestyle vlog thumbnail, and food channel. Warm, retro, instantly recognizable.",
+    dl:"https://fonts.google.com/specimen/Pacifico",src:"Google Fonts" },
+
+  { sec:"video",
+    name:"Lexend",css:"'Lexend',sans-serif",w:"700",style:"Legibility-First Sans",
+    tags:["vi","modern"],lic:"free",
+    desc:"Scientifically designed for maximum legibility. Ideal for subtitles, presentations, and infographic text in video — especially on mobile screens.",
+    dl:"https://fonts.google.com/specimen/Lexend",src:"Google Fonts" },
+
+  // ══════ SECTION: PREMIUM / AGENCY STANDARD ══════
+  { sec:"premium", secLabel:"💎 Premium & Agency-Standard Fonts", secColor:"prem",
+    name:"Circular",css:"'Poppins',sans-serif",w:"700",style:"Geometric Premium",
+    tags:["lgo","vi"],lic:"premium",
+    desc:"Used by Spotify, Airbnb, and major global brands. One of the most trusted premium geometric sans-serifs — the standard of tech product design.",
+    dl:"https://lineto.com/typefaces/circular",src:"Lineto" },
+
+  { sec:"premium",
+    name:"GT Walsheim",css:"'Manrope',sans-serif",w:"700",style:"Friendly Geometric",
+    tags:["lgo","vi","modern"],lic:"premium",
+    desc:"Inspired by 1930s Swiss poster design. Balances geometric construction with warmth — perfect for modern branding with a human touch.",
+    dl:"https://www.grillitype.com/typeface/gt-walsheim",src:"Grilli Type" },
+
+  { sec:"premium",
+    name:"Neue Haas Grotesk",css:"'Work Sans',sans-serif",w:"700",style:"Swiss Grotesque",
+    tags:["lgo","vi"],lic:"premium",
+    desc:"The original inspiration behind Helvetica. Premium revival used by Apple, top fashion houses, and luxury editorial brands globally.",
+    dl:"https://commercialtype.com/catalog/neue_haas_grotesk",src:"Commercial Type" },
+
+  { sec:"premium",
+    name:"Monument Grotesk",css:"'Epilogue',sans-serif",w:"900",style:"Character Grotesque",
+    tags:["lgo","vi","bold"],lic:"premium",
+    desc:"By Dinamo — sturdy, impactful character with unconventional letterforms. The font for brands seeking a bold but polished, non-generic identity.",
+    dl:"https://abcdinamo.com/typefaces/abc-monument-grotesk",src:"ABC Dinamo" },
+
+  { sec:"premium",
+    name:"Canela Light",css:"'DM Serif Display',serif",w:"300",style:"High-Contrast Serif",
+    tags:["lgo","vi","elegant"],lic:"premium",
+    desc:"Commercial Type's premium high-contrast serif — bringing editorial authority to any brand wanting sophistication with a contemporary edge.",
+    dl:"https://commercialtype.com/catalog/canela",src:"Commercial Type" },
+
+];
+
+// ─── STATE ───
+let filterState='all', preview='Design Never Sleeps', size=42;
+
+function render(){
+  const search=document.getElementById('si').value.toLowerCase();
+  const grid=document.getElementById('grid');
+
+  // Group by section
+  const sections={};
+  const sectionOrder=[];
+  FONTS.forEach(f=>{
+    const mf=
+      filterState==='all'||
+      f.tags.includes(filterState)||
+      (filterState==='free'&&f.lic==='free');
+    const ms=
+      !search||
+      f.name.toLowerCase().includes(search)||
+      f.style.toLowerCase().includes(search)||
+      f.desc.toLowerCase().includes(search)||
+      f.tags.some(t=>t.includes(search));
+    if(mf&&ms){
+      if(!sections[f.sec]){
+        sections[f.sec]={label:f.secLabel,color:f.secColor,items:[]};
+        sectionOrder.push(f.sec);
+      }
+      sections[f.sec].items.push(f);
+    }
+  });
+
+  const total=Object.values(sections).reduce((a,s)=>a+s.items.length,0);
+  document.getElementById('vc').textContent=total;
+
+  if(total===0){
+    grid.innerHTML=`<div class="nr"><h3>NO FONTS FOUND</h3><p>Try a different search or filter.</p></div>`;
+    return;
+  }
+
+  const licHtml={
+    free:`<span class="lic free">✓ Free</span>`,
+    trial:`<span class="lic trial">⚡ Trial Free</span>`,
+    premium:`<span class="lic premium">💎 Premium</span>`,
+    personal:`<span class="lic personal">⚠ Personal Use</span>`
+  };
+  const tagDef={nick:'🎬 Nick VFX',esp:'🎮 Esports',lgo:'⬡ Logotype',beh:'⬡ Behance',vi:'🔥 Viral',pr:'💎 Premium',gd:'🎨 Design'};
+  const showTags=['nick','esp','lgo','beh','vi'];
+
+  let html='';
+  sectionOrder.forEach(sec=>{
+    const s=sections[sec];
+    const unique=[];
+    const seen=new Set();
+    s.items.forEach(f=>{if(!seen.has(f.name)){seen.add(f.name);unique.push(f);}});
+    if(!unique.length)return;
+
+    html+=`<div class="ghdr ${s.color}" id="sec-${sec}"><div class="gdot" style="background:${getSecColor(s.color)}"></div><span>${s.label||sec.toUpperCase()}</span><small>${unique.length} fonts</small></div>`;
+
+    unique.forEach(f=>{
+      const tags=f.tags.filter(t=>showTags.includes(t)).map(t=>`<span class="tag ${t}">${tagDef[t]||t}</span>`).join('');
+      const bBtn=f.behance?`<a class="blink" href="${f.behance}" target="_blank" rel="noopener">⬡ View on Behance ${EX}</a>`:'';
+      const altBtn=f.alt?`<a class="db s" href="${f.alt}" target="_blank" rel="noopener">${EX} Alt</a>`:'';
+
+      html+=`<div class="fc">
+        <div class="ct"><div class="fn">${f.name}</div><div class="tags">${tags}</div></div>
+        <div class="pv" style="font-family:${f.css};font-weight:${f.w};font-size:${size}px;">${preview||'Aa Bb Cc'}</div>
+        <div class="dc">${f.desc}${bBtn}</div>
+        <div class="cb">
+          <div class="cm"><span class="sbadge">${f.style}</span><div style="display:flex;gap:5px;align-items:center;flex-wrap:wrap;">${licHtml[f.lic]}<span style="font-size:9px;color:var(--muted);">via ${f.src}</span></div></div>
+          <div class="bg">${altBtn}<a class="db p" href="${f.dl}" target="_blank" rel="noopener">${DL} Download</a></div>
+        </div>
+      </div>`;
+    });
+  });
+
+  grid.innerHTML=html;
+}
+
+function getSecColor(c){
+  const m={nick:'#ff3d6b',lgo:'#ff9500',esp:'#7b5cff',beh:'#00d8ff',vid:'#c8ff00',prem:'#ffc800'};
+  return m[c]||'#c8ff00';
+}
+
+// Update total count in hero
+function updateTotal(){
+  document.getElementById('totalCount').textContent=FONTS.length;
+}
+
+// Events
+document.getElementById('si').addEventListener('input',render);
+document.getElementById('fr').addEventListener('click',e=>{
+  if(!e.target.dataset.f)return;
+  document.querySelectorAll('.fb').forEach(b=>b.classList.remove('on'));
+  e.target.classList.add('on');
+  filterState=e.target.dataset.f;
+  render();
+});
+document.getElementById('pi').addEventListener('input',e=>{preview=e.target.value;render();});
+document.getElementById('sr').addEventListener('input',e=>{
+  size=e.target.value;
+  document.getElementById('sv').textContent=size+'px';
+  render();
+});
+
+// Section nav scroll
+document.querySelectorAll('.snb').forEach(b=>{
+  b.addEventListener('click',()=>{
+    document.querySelectorAll('.snb').forEach(x=>x.classList.remove('on'));
+    b.classList.add('on');
+    const jump=b.dataset.jump;
+    if(jump==='all'){window.scrollTo({top:0,behavior:'smooth'});return;}
+    const el=document.getElementById('sec-'+jump);
+    if(el){el.scrollIntoView({behavior:'smooth',block:'start'});}
+  });
+});
+
+updateTotal();
+render();
+</script>
+</body>
+</html>
